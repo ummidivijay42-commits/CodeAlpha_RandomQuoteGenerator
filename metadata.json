@@ -1,0 +1,6 @@
+{
+  "name": "CodeAlpha Random Quote Generator",
+  "description": "A premium, high-fidelity Material 3 Random Quote Generator application for the CodeAlpha internship task, with animations, smooth loading effects, and beautiful typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
